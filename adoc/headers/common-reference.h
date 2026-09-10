@@ -6,7 +6,7 @@ namespace sycl {
 class T {
   ...
 
-      public : T(const T& rhs);
+  public : T(const T& rhs);
 
   T(T&& rhs);
 
